@@ -1,1 +1,40 @@
-Welcome to the mcp wiki!
+# DashyNMS MCP user guide
+
+<img src="https://dashynms.pckp.net/assets/img/favicon.svg" alt="DashyNMS" width="80" height="80">
+
+**Ask an AI assistant about your LibreNMS network.**
+
+DashyNMS MCP lets Claude, or any other assistant that speaks the Model Context Protocol, answer questions from your own LibreNMS server. It only reads. This guide is for anyone who runs the server themselves, or uses it through DashyNMS on a computer.
+
+[Website](https://dashynms.pckp.net/mcp/) · [Downloads](https://github.com/DashyNMS/mcp/releases) · [Report a problem](https://github.com/DashyNMS/mcp/issues)
+
+These pages cover DashyNMS MCP 2.0. Until 2.0 is released, use a nightly build to follow along.
+
+## Start here
+
+- [Getting started](Getting-started): what the server does, what you need, and your first question.
+- [Use it inside DashyNMS Desktop](Use-it-inside-DashyNMS-Desktop): nothing to install, if you use the app.
+- [Run it with Docker](Run-it-with-Docker)
+- [Run it without Docker](Run-it-without-Docker)
+
+## Everyday tasks
+
+- [Connect your assistant](Connect-your-assistant): Claude Code, Claude Desktop and other clients.
+- [Ask good questions](Ask-good-questions): what you can ask, and what to do when an answer is incomplete.
+- [Use prompts and your own reference files](Use-prompts-and-your-own-reference-files): ready-made investigations, runbooks and site notes.
+
+## Run it for your team
+
+- [Add Unimus and Graylog](Add-Unimus-and-Graylog): configuration backups and log messages.
+- [Share one server over HTTP](Share-one-server-over-HTTP): one server, a token for each person.
+- [Control what assistants can do](Control-what-assistants-can-do): turn tools off, limit requests and keep an audit trail.
+
+## Help and reference
+
+- [Accounts and permissions](Accounts-and-permissions): the token to make, and what it needs to see.
+- [Tools](Tools): every tool and what it answers.
+- [Settings](Settings): every setting and its default.
+- [Privacy](Privacy): what's sent to a model, what's hidden and what's kept.
+- [Troubleshooting](Troubleshooting): start-up, connection and answers that look wrong.
+
+For DashyNMS itself, see the [Desktop user guide](https://github.com/DashyNMS/desktop/wiki) and the [Mobile user guide](https://github.com/DashyNMS/mobile/wiki). For a security problem, use the [security reporting instructions](https://github.com/DashyNMS/mcp/blob/main/SECURITY.md).
