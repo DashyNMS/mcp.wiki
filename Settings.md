@@ -1,4 +1,4 @@
-Every setting is an environment variable. Only the LibreNMS address and token are required, and not even those when `MCP_TOOLS_ALLOW` is just `dashynms_help`.
+Every setting is an environment variable; the server reads no command-line options or configuration files. Only the LibreNMS address and token are required, and not even those when `MCP_TOOLS_ALLOW` is just `dashynms_help`.
 
 ## LibreNMS
 
@@ -31,7 +31,7 @@ Every setting is an environment variable. Only the LibreNMS address and token ar
 | --- | --- | --- |
 | `MCP_TRANSPORT` | `stdio` | `stdio`, where the assistant starts the server, or `http` |
 | `MCP_HTTP_TOKENS` | | Who may use it, as `label:token`, comma-separated. Tokens need at least 32 characters. |
-| `MCP_HTTP_PORT` | `8080` | The port to listen on |
+| `MCP_HTTP_PORT` | `8080` | The port to listen on, 1 to 65535 |
 | `MCP_HTTP_ADDRESS` | `127.0.0.1` | The address to listen on, or `*` for all. The image uses `*`. |
 | `MCP_HTTP_ALLOWED_ORIGINS` | | `Origin` values to accept, for a client that sends one |
 
@@ -41,10 +41,10 @@ Every setting is an environment variable. Only the LibreNMS address and token ar
 | --- | --- | --- |
 | `MCP_TOOLS_ALLOW`, `MCP_TOOLS_DENY` | | [Turn tools off](Control-what-assistants-can-do#turn-tools-off) |
 | `MCP_MAX_CONCURRENT_REQUESTS` | `8` | Requests in progress to each service, 1 to 256 |
-| `MCP_RATE_LIMIT_PER_MINUTE` | `0` | Calls each client may make in a minute, or `0` for no limit |
+| `MCP_RATE_LIMIT_PER_MINUTE` | `0` | Calls each client may make in a minute (1 to 10000), or `0` for no limit |
 | `MCP_HELP_REFRESH` | `false` | Fetch newer [user guides](Privacy#user-guides) from GitHub for `dashynms_help` |
-| `MCP_MAX_RESULT_BYTES` | `16384` | The most one answer holds |
-| `AUDIT_GELF_URL` | | A GELF input for the audit trail |
+| `MCP_MAX_RESULT_BYTES` | `16384` | The most JSON one answer holds, at least 1024 |
+| `AUDIT_GELF_URL` | | A GELF input for the audit trail (HTTP defaults to `/gelf`, UDP to port 12201) |
 | `AUDIT_GELF_TRUSTED_CERTS` | | Certificate fingerprints to trust |
 
 ## Kept answers and files
@@ -53,8 +53,8 @@ Every setting is an environment variable. Only the LibreNMS address and token ar
 | --- | --- | --- |
 | `MCP_LAST_KNOWN_GOOD` | `true` | Give the last good answer when LibreNMS can't be reached |
 | `MCP_LAST_KNOWN_GOOD_HOURS` | `24` | How old it may be, 1 to 168 hours |
-| `MCP_LAST_KNOWN_GOOD_DIR` | | A folder to keep answers in after a restart |
-| `MCP_RESOURCES_DIR` | | A folder of [your own files](Use-prompts-and-your-own-reference-files#add-your-own-files) |
+| `MCP_LAST_KNOWN_GOOD_DIR` | | A full folder path to keep encrypted answers after a restart (`/data` in Docker) |
+| `MCP_RESOURCES_DIR` | | A full folder path of [your own files](Use-prompts-and-your-own-reference-files#add-your-own-files) |
 
 ## Sensor limits
 
