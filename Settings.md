@@ -56,6 +56,13 @@ Every setting is an environment variable; the server reads no command-line optio
 | `MCP_LAST_KNOWN_GOOD_DIR` | | A full folder path to keep encrypted answers after a restart (`/data` in Docker) |
 | `MCP_RESOURCES_DIR` | | A full folder path of [your own files](Use-prompts-and-your-own-reference-files#add-your-own-files) |
 
+## Vulnerability checks
+
+| Setting | Default | What it's for |
+| --- | --- | --- |
+| `MCP_VULNERABILITY_CHECKS` | `off` | `accept-nvd-disclosure` [checks firmware for known vulnerabilities](Check-firmware-for-known-vulnerabilities) once a day, which tells NVD the products and versions you run |
+| `MCP_VULNERABILITY_DIR` | | A full folder path to keep the results in. Needed when checks are on |
+
 ## Sensor limits
 
 `MCP_DBM_*`, `MCP_SIGNAL_*`, `MCP_TEMPERATURE_*` and `MCP_FAN_SPEED_*` set the limits readings are judged by, and `MCP_OVERRIDE_SENSOR_LIMITS` makes them win over the limits in LibreNMS. The [developer guide](https://github.com/DashyNMS/mcp/blob/main/docs/DEVELOPMENT.md#host-sensor-thresholds) lists them.

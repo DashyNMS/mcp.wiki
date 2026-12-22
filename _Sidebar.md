@@ -17,6 +17,7 @@
 **Run it for your team**
 
 - [Add Unimus and Graylog](Add-Unimus-and-Graylog)
+- [Check firmware for known vulnerabilities](Check-firmware-for-known-vulnerabilities)
 - [Share one server over HTTP](Share-one-server-over-HTTP)
 - [Control what assistants can do](Control-what-assistants-can-do)
 

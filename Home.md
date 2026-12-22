@@ -26,6 +26,7 @@ These pages cover DashyNMS MCP 2.0.
 ## Run it for your team
 
 - [Add Unimus and Graylog](Add-Unimus-and-Graylog): configuration backups and log messages.
+- [Check firmware for known vulnerabilities](Check-firmware-for-known-vulnerabilities): turn on the daily check, and read what it finds.
 - [Share one server over HTTP](Share-one-server-over-HTTP): one server, a token for each person.
 - [Control what assistants can do](Control-what-assistants-can-do): turn tools off, limit requests and keep an audit trail.
 

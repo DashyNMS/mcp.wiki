@@ -8,8 +8,11 @@ The assistant chooses these itself. You need their names to [turn one off](Contr
 | `active_alerts` | What's alerting, or what was raised in a window of time |
 | `network_events` | What happened across the network, and when |
 | `health_overview` | Sensors near or past their limits, worst first |
+| `firmware_vulnerabilities` | Which devices run firmware with published vulnerabilities, and which to look at first |
 | `top_interfaces`, `top_errors`, `top_devices` | What's busiest or failing |
 | `list_groups_and_locations` | Device groups and locations, with how many devices are down |
+
+`firmware_vulnerabilities` reads the results of [vulnerability checks](Check-firmware-for-known-vulnerabilities), which are off until you turn them on.
 
 ## Devices and ports
 
